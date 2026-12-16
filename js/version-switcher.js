@@ -1,7 +1,8 @@
 /* ── Version switcher — solo wireframe, rimuovere in produzione ── */
 (function () {
   var path        = window.location.pathname;
-  var isEcommerce = path.includes('/ecommerce/');
+  var isV2        = path.includes('/ecommerce-v2/');
+  var isEcommerce = isV2 || path.includes('/ecommerce/');
   var page        = path.split('/').pop() || 'index.html';
 
   /* ── 1. Barra switcher (28px, fixed top:0) ── */
@@ -18,8 +19,10 @@
   wfLink.onmouseleave = function() { wfLink.style.color = 'rgba(255,255,255,0.45)'; };
   bar.appendChild(wfLink);
 
+  var pre = isEcommerce ? '../' : '';
   [['Vetrina', isEcommerce ? '../' + page : null],
-   ['E-commerce', isEcommerce ? null : 'ecommerce/' + page]
+   ['E-commerce', isEcommerce && !isV2 ? null : pre + 'ecommerce/' + page],
+   ['E-commerce v2 (anteprima)', isV2 ? null : pre + 'ecommerce-v2/' + page]
   ].forEach(function(item) {
     var label = item[0], url = item[1];
     var isCurrent = !url;

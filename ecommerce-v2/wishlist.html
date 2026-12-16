@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist — DAG Gioielli</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="css/wireframe.css">
+</head>
+<body>
+
+<header class="site-header site-header--ecommerce" role="banner">
+  <div class="header-inner">
+    <nav class="nav-split nav-split--left" aria-label="Navigazione principale">
+      <a href="about.html"       class="nav-link">About</a>
+      <a href="filosofia.html"  class="nav-link">Filosofia</a>
+      <a href="collections.html" class="nav-link">Collezioni</a>
+    </nav>
+    <a href="index.html" class="header-wordmark" aria-label="DAG Gioielli — Home"><img class="wordmark-logo wordmark-logo--light" src="../Assets/dag_logo_bianco.webp" alt="DAG Gioielli"><img class="wordmark-logo wordmark-logo--dark" src="../Assets/dag_logo.webp" alt="DAG Gioielli"></a>
+    <nav class="nav-split nav-split--right" aria-label="Navigazione secondaria">
+      <a href="stores.html"  class="nav-link">Stores</a>
+      <a href="events.html"  class="nav-link">Eventi</a>
+      <a href="contact.html" class="nav-link">Contatti</a>
+      <div class="nav-icons">
+        <a href="account.html" class="nav-account" aria-label="Area riservata">
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" stroke="currentColor" fill="none" stroke-width="1.4"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="cart.html" class="nav-cart" aria-label="Carrello — 0 articoli">
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" stroke="currentColor" fill="none" stroke-width="1.4"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="nav-cart__count">0</span>
+        </a>
+      </div>
+    </nav>
+    <button class="hamburger" aria-label="Apri menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<div class="drawer-overlay"></div>
+<nav class="mobile-drawer">
+  <button class="drawer-close">✕</button>
+  <div class="drawer-nav">
+    <a href="about.html">About</a><a href="filosofia.html">Filosofia</a>
+    <a href="collections.html">Collezioni</a>
+    <a href="stores.html">Stores</a>
+    <a href="events.html">Eventi</a><a href="contact.html">Contatti</a>
+  </div>
+  <div class="drawer-footer">
+    <a href="account.html" class="btn btn--outline">Account</a>
+    <a href="cart.html" class="btn btn--filled">Carrello</a>
+  </div>
+</nav>
+
+<nav class="breadcrumb" aria-label="Percorso">
+  <ol>
+    <li><a href="index.html">DAG</a></li>
+    <li><a href="account.html">Account</a>
+    <a href="cart.html">Carrello</a></li>
+    <li aria-current="page">Wishlist</li>
+  </ol>
+</nav>
+
+<main>
+
+
+<!-- ══ MAIN LAYOUT ════════════════════════════════════════════════ -->
+<section class="section section--lg" style="padding-top:2.5rem;">
+  <div class="wrap">
+    <div class="wl-layout">
+
+      <!-- ── SIDEBAR: gestione liste ──────────────────────────── -->
+      <aside class="wl-sidebar">
+        <p class="wl-sidebar__title">Le mie liste</p>
+
+        <!-- Lista attiva -->
+        <div class="wl-list-item active" role="button" tabindex="0" aria-pressed="true">
+          <span class="wl-list-item__name">Lista principale</span>
+          <span class="wl-list-item__count">3</span>
+        </div>
+
+        <!-- Seconda lista esempio -->
+        <div class="wl-list-item" role="button" tabindex="0" aria-pressed="false">
+          <span class="wl-list-item__name">Regali</span>
+          <span class="wl-list-item__count">1</span>
+        </div>
+
+        <!-- Crea nuova lista -->
+        <button class="wl-new-list" id="btnNuovaLista" onclick="document.getElementById('wlModal').classList.add('open')">
+          <svg viewBox="0 0 24 24" width="13" height="13" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          Nuova lista
+        </button>
+
+        <span class="wf-note" style="display:block;margin-top:.6rem;">DEV: liste multiple = YITH Wishlist Premium. Free: solo "Lista principale".</span>
+
+        <!-- Condivisione -->
+        <div class="wl-share">
+          <p class="wl-share__label">Condividi lista</p>
+          <div class="wl-share__url">
+            <input class="wl-share__input" type="text" value="daggioielli.it/wishlist/a3f9b2/" readonly aria-label="Link condivisione wishlist">
+            <button class="wl-share__copy" onclick="this.textContent='Copiato!'">Copia</button>
+          </div>
+          <span class="wf-note" style="display:block;margin-top:.4rem;">DEV: URL generato da YITH Premium — opzione "Lista pubblica" abilitata dall'utente.</span>
+        </div>
+      </aside>
+
+      <!-- ── MAIN: prodotti nella lista ───────────────────────── -->
+      <div>
+        <div class="wl-header">
+          <h1 class="wl-header__title">Lista principale <span style="font-family:var(--font-sans);font-size:14px;color:var(--wf-ghost);font-weight:400;">— 3 prodotti</span></h1>
+          <div class="wl-header__actions">
+            <button class="btn btn--outline" style="font-size:12px;padding:.5rem 1rem;">Rinomina lista</button>
+            <button class="btn btn--filled" style="font-size:12px;padding:.5rem 1rem;">Aggiungi tutto al carrello</button>
+          </div>
+        </div>
+        <span class="wf-note" style="display:block;margin-bottom:2rem;">DEV (YITH): "Aggiungi tutto al carrello" = funzione YITH Premium. "Rinomina lista" = YITH Premium. CTA singolo per prodotto = disponibile anche Free via shortcode.</span>
+
+        <!-- Griglia prodotti wishlist (stato A: lista con prodotti) -->
+        <div class="variants-grid">
+
+          <!-- Prodotto 1 — Muamara Jaipur -->
+          <div class="product-card fade">
+            <div style="position:relative;">
+              <a href="product.html?ref=muamara-jaipur" class="product-card__img" aria-label="Muamara Jaipur">
+                <div class="img-ph ar-3-4"><span class="img-ph__label">Bracciale Muamara Jaipur</span></div>
+              </a>
+              <button class="wishlist-btn product-card__wishlist active" aria-label="Rimuovi dalla wishlist" title="Rimuovi dalla wishlist">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__category">Muamara Jaipur</p>
+              <p class="product-card__name">Colore 1 <span class="wf-note">da definire</span></p>
+              <p class="product-card__price">€ 185 <span class="wf-note">da verificare</span></p>
+              <a href="product.html?ref=muamara-jaipur" class="btn btn--filled product-card__cta">Ordina</a>
+            </div>
+          </div>
+
+          <!-- Prodotto 2 — Muamara Star -->
+          <div class="product-card fade fade-d1">
+            <div style="position:relative;">
+              <a href="product.html?ref=muamara-star" class="product-card__img" aria-label="Muamara Star">
+                <div class="img-ph ar-3-4"><span class="img-ph__label">Bracciale Muamara Star</span></div>
+              </a>
+              <button class="wishlist-btn product-card__wishlist active" aria-label="Rimuovi dalla wishlist" title="Rimuovi dalla wishlist">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__category">Muamara Star</p>
+              <p class="product-card__name">Colore 1 <span class="wf-note">da definire</span></p>
+              <p class="product-card__price">€ 210 <span class="wf-note">da verificare</span></p>
+              <a href="product.html?ref=muamara-star" class="btn btn--filled product-card__cta">Ordina</a>
+            </div>
+          </div>
+
+          <!-- Prodotto 3 — Muamara Precious -->
+          <div class="product-card fade fade-d2">
+            <div style="position:relative;">
+              <a href="product.html?ref=muamara-precious" class="product-card__img" aria-label="Muamara Precious">
+                <div class="img-ph ar-3-4"><span class="img-ph__label">Bracciale Muamara Precious</span></div>
+              </a>
+              <button class="wishlist-btn product-card__wishlist active" aria-label="Rimuovi dalla wishlist" title="Rimuovi dalla wishlist">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__category">Muamara Precious</p>
+              <p class="product-card__name">Colore 1 <span class="wf-note">da definire</span></p>
+              <p class="product-card__price">€ 320 <span class="wf-note">da verificare</span></p>
+              <a href="product.html?ref=muamara-precious" class="btn btn--filled product-card__cta">Ordina</a>
+            </div>
+          </div>
+
+        </div><!-- /grid -->
+
+        <!-- ── STATO B: lista vuota (esempio commentato) ──────── -->
+        <!--
+        WIREFRAME NOTA: mostrare questo blocco quando la lista è vuota.
+        Nascondere la griglia sopra e mostrare wl-empty al suo posto.
+        DEV: YITH gestisce lo stato vuoto con template yith-wcwl-wishlist-empty.php
+        -->
+        <div class="wl-empty" style="display:none;" aria-hidden="true">
+          <div class="wl-empty__icon">♡</div>
+          <p class="wl-empty__title">Questa lista è vuota</p>
+          <p class="wl-empty__text">Salva i gioielli che ti interessano con il cuore accanto all'immagine. Li trovi qui quando sei pronta.</p>
+          <a href="shop.html" class="btn btn--filled" style="font-size:12px;">Esplora lo Shop</a>
+        </div>
+
+      </div><!-- /main -->
+    </div><!-- /wl-layout -->
+  </div>
+</section>
+
+<!-- ══ MODAL: crea nuova lista ════════════════════════════════════ -->
+<div class="wl-modal-overlay" id="wlModal" role="dialog" aria-modal="true" aria-labelledby="wlModalTitle"
+     onclick="if(event.target===this)this.classList.remove('open')">
+  <div class="wl-modal">
+    <p class="wl-modal__title" id="wlModalTitle">Crea nuova lista</p>
+    <label class="wl-modal__label" for="wlListName">Nome della lista</label>
+    <input class="wl-modal__input" id="wlListName" type="text" placeholder="es. Regali, Sogni, Per me…" maxlength="40">
+    <span class="wf-note" style="display:block;margin-top:-.75rem;margin-bottom:1.25rem;">DEV: nome lista salvato via YITH AJAX — max 40 caratteri. Nomi duplicati: YITH aggiunge suffisso numerico.</span>
+    <div class="wl-modal__actions">
+      <button class="btn btn--outline" style="font-size:12px;padding:.5rem 1rem;" onclick="document.getElementById('wlModal').classList.remove('open')">Annulla</button>
+      <button class="btn btn--filled" style="font-size:12px;padding:.5rem 1rem;" onclick="document.getElementById('wlModal').classList.remove('open')">Crea lista</button>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-grid" style="grid-template-columns:2fr 1fr 1fr 1fr 1fr;">
+    <div>
+      <img src="../Assets/dag_logo_bianco.webp" alt="DAG Gioielli" style="width:60px;height:auto;margin-bottom:1.25rem;opacity:.92;">
+      <p class="footer-tagline">Gioielli tessili realizzati a mano a Milano.</p>
+    </div>
+    <div class="footer-col"><p class="footer-col-title">Navigazione</p><a href="about.html">About</a><a href="filosofia.html">Filosofia</a><a href="collections.html">Collezioni</a><a href="stores.html">Stores</a></div>
+    <div class="footer-col"><p class="footer-col-title">Acquisto</p><a href="faq.html">FAQ</a><a href="shipping.html">Spedizioni</a><a href="wishlist.html">Wishlist</a><a href="account.html">Il mio account</a></div>
+    <div class="footer-col"><p class="footer-col-title">Brand</p><a href="events.html">Eventi</a><a href="contact.html">Contatti</a><a href="stores.html">Trova un rivenditore</a></div>
+    <div class="footer-col"><p class="footer-col-title">Contatti</p><a href="mailto:info@dag-gioielli.com">info@dag-gioielli.com</a><a class="footer-ig" href="https://www.instagram.com/daggioielli" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 DAG Gioielli · P.IVA <span style="white-space:nowrap;">IT 00000000000</span></p>
+    <div style="display:flex;gap:1.5rem;"><a href="privacy.html">Privacy Policy</a><a href="cookie.html">Cookie Policy</a></div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/version-switcher.js"></script>
+</body>
+</html>

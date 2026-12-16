@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ═══ SEO — rimuovere "Wireframe" dal title in produzione ════════
+       Lunghezza ottimale title: 50-60 caratteri
+       Lunghezza ottimale description: 150-160 caratteri            -->
+  <title>DAG Gioielli | Gioielli Tessili Artigianali a Milano</title>
+  <meta name="description" content="DAG Gioielli crea bracciali, collane e orecchini tessili artigianali a Milano. Pietre semipreziose, argento 925 e lavorazione a telaio fatta a mano.">
+  <meta name="robots" content="index, follow">
+  <!-- ⚠ DEV: aggiornare href con il dominio definitivo prima del go-live -->
+  <link rel="canonical" href="https://www.daggioielli.it/">
+
+  <!-- Open Graph — social sharing (1200×630 px per og:image) -->
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="DAG Gioielli | Gioielli Tessili Artigianali a Milano">
+  <meta property="og:description" content="Gioielli tessili artigianali realizzati a mano a Milano. Pietre semipreziose, argento 925 e lavorazione a telaio.">
+  <meta property="og:image"       content="https://www.daggioielli.it/Assets/og/og-home.jpg">
+  <meta property="og:url"         content="https://www.daggioielli.it/">
+  <meta property="og:locale"      content="it_IT">
+  <meta property="og:site_name"   content="DAG Gioielli">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="DAG Gioielli | Gioielli Tessili Artigianali">
+  <meta name="twitter:description" content="Gioielli tessili artigianali realizzati a mano a Milano.">
+  <meta name="twitter:image"       content="https://www.daggioielli.it/Assets/og/og-home.jpg">
+
+  <link rel="stylesheet" href="css/wireframe.css">
+
+  <!-- ═══ JSON-LD Structured Data ══════════════════════════════════
+       DEV (WordPress): installare Schema Pro o usare Yoast SEO Premium.
+       Rank Math Pro genera Organization + WebSite automaticamente
+       se configurato in Rank Math → Impostazioni generali → Schema.   -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.daggioielli.it/#organization",
+        "name": "DAG Gioielli",
+        "url": "https://www.daggioielli.it",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.daggioielli.it/Assets/logo.svg",
+          "width": 200, "height": 60
+        },
+        "description": "Gioielli tessili artigianali realizzati a mano a Milano. Pietre semipreziose, argento 925 e tessitura a telaio.",
+        "email": "info@dag-gioielli.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Milano",
+          "addressRegion": "MI",
+          "addressCountry": "IT"
+        },
+        "sameAs": [
+          "https://www.instagram.com/daggioielli"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.daggioielli.it/#website",
+        "url": "https://www.daggioielli.it",
+        "name": "DAG Gioielli",
+        "inLanguage": "it-IT",
+        "publisher": { "@id": "https://www.daggioielli.it/#organization" }
+      }
+    ]
+  }
+  </script>
+<style>
+.hero--home .btn{background:var(--wf-clay);border-color:var(--wf-clay);color:#F2EDE4}
+.hero--home .btn:hover{background:var(--wf-text);border-color:var(--wf-text);color:#F2EDE4}
+.manifesto-title{font-size:clamp(34px,4.3vw,74px);line-height:1.08;text-wrap:balance}
+@media (max-width:1024px){.manifesto-title{font-size:clamp(34px,7.6vw,64px)}}
+.btn--brown{background:var(--wf-text);border-color:var(--wf-text);color:#F2EDE4}
+.btn--brown:hover{background:var(--wf-clay);border-color:var(--wf-clay);color:#F2EDE4}
+</style>
+</head>
+<body>
+
+<!-- ═══ HEADER ═══════════════════════════════════════════════════ -->
+<!-- DEV e-commerce: aggiunge icone account + carrello rispetto alla vetrina -->
+<header class="site-header site-header--ecommerce on-hero" role="banner">
+  <div class="header-inner">
+    <nav class="nav-split nav-split--left" aria-label="Navigazione principale">
+      <a href="about.html"       class="nav-link">About</a>
+      <a href="filosofia.html"  class="nav-link">Filosofia</a>
+      <a href="collections.html" class="nav-link">Collezioni</a>
+    </nav>
+    <a href="index.html" class="header-wordmark" aria-label="DAG Gioielli — Home">
+      <img class="wordmark-logo wordmark-logo--light" src="../Assets/dag_logo_bianco.webp" alt="DAG Gioielli">
+      <img class="wordmark-logo wordmark-logo--dark" src="../Assets/dag_logo.webp" alt="DAG Gioielli">
+    </a>
+    <nav class="nav-split nav-split--right" aria-label="Navigazione secondaria">
+      <a href="stores.html"  class="nav-link">Stores</a>
+      <a href="events.html"  class="nav-link">Eventi</a>
+      <a href="contact.html" class="nav-link">Contatti</a>
+      <div class="nav-icons">
+        <a href="account.html" class="nav-account" aria-label="Area riservata">
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" stroke="currentColor" fill="none" stroke-width="1.4"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="cart.html" class="nav-cart" aria-label="Carrello — 0 articoli">
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" stroke="currentColor" fill="none" stroke-width="1.4"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="nav-cart__count">0</span>
+        </a>
+      </div>
+    </nav>
+    <button class="hamburger" aria-label="Apri menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="mobile-drawer" aria-label="Menu mobile">
+  <button class="drawer-close" aria-label="Chiudi">✕</button>
+  <div class="drawer-nav">
+    <a href="about.html">About</a>
+    <a href="filosofia.html">Filosofia</a>
+    <a href="collections.html">Collezioni</a>
+    <a href="stores.html">Stores</a>
+    <a href="events.html">Eventi</a>
+    <a href="contact.html">Contatti</a>
+  </div>
+  <div class="drawer-footer">
+    <a href="account.html" class="btn btn--outline">Account</a>
+    <a href="cart.html" class="btn btn--filled">Carrello</a>
+  </div>
+</nav>
+
+<main>
+
+
+
+<!--
+  ╔══════════════════════════════════════════════════════════════════╗
+  ║  DEV NOTES — index.html (Home Page)                             ║
+  ║  Effort totale pagina: ★★★★ (alto — sezioni animate,            ║
+  ║  collection index JS, still life IntersectionObserver)          ║
+  ╠══════════════════════════════════════════════════════════════════╣
+  ║  WORDPRESS / ELEMENTOR                                          ║
+  ║  • Template: Elementor Canvas (full-width, zero padding WP)    ║
+  ║  • Header: theme header custom o Elementor Header Builder       ║
+  ║    (Hello Elementor + Elementor Pro). Sticky con JS/CSS. ★★     ║
+  ║  • Animazioni .fade (IntersectionObserver in main.js):          ║
+  ║    replicabile con Elementor Motion Effects > Entrance           ║
+  ║    Animation (Fade In / Slide Up). Nessun plugin extra. ★        ║
+  ║  • Sezione 05 — Collection Index (hover + image crossfade):    ║
+  ║    ⚠ Non replicabile nativamente in Elementor. Richiede         ║
+  ║    widget HTML + CSS/JS custom (incollare da wireframe).        ║
+  ║    Alternativa plugin: JetTabs o Dynamic Content for            ║
+  ║    Elementor con trigger hover. ★★★★                             ║
+  ║  • Sezione 06 — Still Life editoriale (reveal sequenziale):    ║
+  ║    ⚠ Completamente custom JS + CSS. In Elementor: sezione       ║
+  ║    con background image + widget HTML per i gioielli PNG.       ║
+  ║    Il JS (IntersectionObserver + setTimeout) va incollato       ║
+  ║    in Elementor > Custom Code o in un plugin Snippets. ★★★★     ║
+  ║  • PNG scontornati gioielli (still life): fornire come PNG      ║
+  ║    con sfondo trasparente. Caricare in Media Library WP.        ║
+  ║  • Sezione 03 "Come nasce": griglia 3 col + numero seriale —   ║
+  ║    Elementor Inner Section 3 col, widget Icon Box. ★             ║
+  ║  • Sezione 07 CTA dark band: sezione sfondo scuro, widget       ║
+  ║    Heading + Button. ★                                          ║
+  ║                                                                  ║
+  ║  SEO WORDPRESS                                                   ║
+  ║  • Schema Organization + WebSite già nel JSON-LD.              ║
+  ║    In Rank Math: Rank Math → Impostazioni generali → Schema     ║
+  ║    → Organization. Compilare logo e sameAs (Instagram).         ║
+  ║  • OG image: Assets/og/og-home.jpg 1200×630px (da creare)      ║
+  ║  • ⚠ Canonical URL: aggiornare con dominio definitivo           ║
+  ║    in tutti i <link rel="canonical"> prima del go-live.         ║
+  ╚══════════════════════════════════════════════════════════════════╝
+-->
+
+<!-- ═══ 01 · HERO ════════════════════════════════════════════════ -->
+<!-- DEV: Hero full-viewport con immagine di sfondo, overlay gradiente,
+     testo e due CTA. Elementor: sezione 1 col stretch, background
+     image cover, min-height 100vh, widget Heading + Text + 2×Button.
+     Overlay via Advanced > Background Overlay rgba. ★★ -->
+<section class="hero hero--home" aria-label="Hero editoriale">
+  <div class="hero__bg">
+    <img src="../Assets/img/hero_dag.webp" alt="Bracciali tessili DAG su braccia incrociate" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%;">
+    <div style="position:absolute;inset:0;background:rgba(0,0,0,0.20);"></div>
+  </div>
+  <div class="hero__gradient" style="background:linear-gradient(to top,rgba(0,0,0,0.68) 0%,rgba(0,0,0,0.4) 40%,rgba(0,0,0,0.12) 75%,transparent 100%);"></div>
+  <div class="hero__content" style="max-width:none;">
+    <h1 class="t-h1 fade">Storie intrecciate<br>da indossare.</h1>
+    <p class="t-body-lg fade fade-d1" style="max-width:520px;">A Milano DAG realizza gioielli tessili, intrecciati a mano, utilizzando pietre semipreziose selezionate, argento placcato oro e filati ricercati. Un sapere tramandato da due generazioni che prende forma intreccio dopo intreccio.</p>
+    <div class="btn-row fade fade-d2">
+      <a href="#le-collezioni" class="btn btn--outline-inv">Esplora le collezioni</a>
+      <a href="about.html"       class="btn btn--outline-inv">Scopri la nostra storia</a>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"><span>Scorri</span></div>
+</section>
+
+<!-- ═══ 02 · MANIFESTO ═══════════════════════════════════════════ -->
+<!-- DEV: Layout 2 col testo (5/7). Elementor Inner Section 2 col,
+     widget Heading + Text Editor + Divider. Nessun plugin. ★ -->
+<section class="section section--lg band--terra">
+  <div class="wrap">
+    <span class="t-label fade" style="margin-bottom:2.5rem;">Il progetto</span>
+    <div class="grid-5-7" style="gap:5rem;align-items:flex-start;">
+      <div>
+        <h2 class="t-h2 manifesto-title fade fade-d1">Un sapere antico.<br>Uno sguardo<br><span style="white-space:nowrap;">contemporaneo.</span></h2>
+      </div>
+      <div>
+        <p class="t-body-lg fade fade-d2">DAG nasce da una storia familiare legata alla gioielleria milanese. Oggi quella tradizione incontra pietre semipreziose selezionate in India, il gesto del telaio e una ricerca contemporanea fatta di materia, colore e leggerezza.</p>
+        <div class="rule mt-md fade fade-d3"></div>
+        <p class="t-body fade fade-d3">Ogni creazione custodisce la storia da cui nasce e trova una forma nuova nel modo in cui viene indossata.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 03 · COLLEZIONI ═══════════════════════════════════════════
+     E-commerce: griglia prodotti con prezzo + CTA ordine.
+     In vetrina questa sezione è un'immagine full-bleed link a collections.html.
+  ════════════════════════════════════════════════════════════════ -->
+<section id="le-collezioni" class="section section--lg" style="border-top:1px solid var(--wf-border);">
+  <div class="wrap">
+    <div class="collections-lead" style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:3rem;flex-wrap:wrap;gap:1rem;">
+      <div>
+        <span class="t-label fade">Le collezioni</span>
+        <h2 class="t-h2 fade fade-d1">I gioielli DAG.</h2>
+      </div>
+      <a href="collections.html" class="btn btn--outline fade fade-d1">Trova il tuo gioiello</a>
+    </div>
+
+    <div class="grid-3 products-grid">
+
+      <div class="product-card fade">
+        <div style="position:relative;">
+          <a href="product.html?ref=jaipur" class="product-card__img" aria-label="Muamara Jaipur">
+            <div class="img-ph ar-3-4"><span class="img-ph__label">Muamara Jaipur · Colore 1</span></div>
+          </a>
+          <button class="wishlist-btn product-card__wishlist" aria-label="Salva in wishlist" title="Salva in wishlist">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="product-card__body">
+          <p class="product-card__category">Muamara Jaipur</p>
+          <p class="product-card__name">Colore 1 <span class="wf-note">da definire</span></p>
+          <p class="product-card__price">€ — <span class="wf-note">da definire</span></p>
+          <a href="product.html?ref=jaipur" class="btn btn--filled product-card__cta">Ordina</a>
+        </div>
+      </div>
+
+      <div class="product-card fade fade-d1">
+        <div style="position:relative;">
+          <a href="product.html?ref=jaipur-fiori" class="product-card__img" aria-label="Muamara Jaipur Fiori">
+            <div class="img-ph ar-3-4"><span class="img-ph__label">Muamara Jaipur Fiori · Colore 1</span></div>
+          </a>
+          <button class="wishlist-btn product-card__wishlist" aria-label="Salva in wishlist" title="Salva in wishlist">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="product-card__body">
+          <p class="product-card__category">Muamara Jaipur Fiori</p>
+          <p class="product-card__name">Colore 1 <span class="wf-note">da definire</span></p>
+          <p class="product-card__price">€ — <span class="wf-note">da definire</span></p>
+          <a href="product.html?ref=jaipur-fiori" class="btn btn--filled product-card__cta">Ordina</a>
+        </div>
+      </div>
+
+      <div class="product-card fade fade-d2">
+        <div style="position:relative;">
+          <a href="product.html?ref=sun" class="product-card__img" aria-label="Muamara Sun">
+            <div class="img-ph ar-3-4"><span class="img-ph__label">Muamara Sun · Colore 1</span></div>
+          </a>
+          <button class="wishlist-btn product-card__wishlist" aria-label="Salva in wishlist" title="Salva in wishlist">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="product-card__body">
+          <p class="product-card__category">Muamara Sun</p>
+          <p class="product-card__name">Colore 1 <span class="wf-note">da definire</span></p>
+          <p class="product-card__price">€ — <span class="wf-note">da definire</span></p>
+          <a href="product.html?ref=sun" class="btn btn--filled product-card__cta">Ordina</a>
+        </div>
+      </div>
+
+      <div class="product-card fade">
+        <div style="position:relative;">
+          <a href="product.html?ref=stones" class="product-card__img" aria-label="Muamara Stones">
+            <div class="img-ph ar-3-4"><span class="img-ph__label">Muamara Stones · Colore 1</span></div>
+          </a>
+          <button class="wishlist-btn product-card__wishlist" aria-label="Salva in wishlist" title="Salva in wishlist">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="product-card__body">
+          <p class="product-card__category">Muamara Stones</p>
+          <p class="product-card__name">Colore 1 <span class="wf-note">da definire</span></p>
+          <p class="product-card__price">€ — <span class="wf-note">da definire</span></p>
+          <a href="product.html?ref=stones" class="btn btn--filled product-card__cta">Ordina</a>
+        </div>
+      </div>
+
+      <div class="product-card fade fade-d1">
+        <div style="position:relative;">
+          <a href="product.html?ref=star" class="product-card__img" aria-label="Muamara Star">
+            <div class="img-ph ar-3-4"><span class="img-ph__label">Muamara Star · Colore 1</span></div>
+          </a>
+          <button class="wishlist-btn product-card__wishlist" aria-label="Salva in wishlist" title="Salva in wishlist">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="product-card__body">
+          <p class="product-card__category">Muamara Star</p>
+          <p class="product-card__name">Colore 1 <span class="wf-note">da definire</span></p>
+          <p class="product-card__price">€ — <span class="wf-note">da definire</span></p>
+          <a href="product.html?ref=star" class="btn btn--filled product-card__cta">Ordina</a>
+        </div>
+      </div>
+
+      <div class="product-card fade fade-d2">
+        <div style="position:relative;">
+          <a href="product.html?ref=textured" class="product-card__img" aria-label="Muamara Textured">
+            <div class="img-ph ar-3-4"><span class="img-ph__label">Muamara Textured · Colore 1</span></div>
+          </a>
+          <button class="wishlist-btn product-card__wishlist" aria-label="Salva in wishlist" title="Salva in wishlist">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="product-card__body">
+          <p class="product-card__category">Muamara Textured</p>
+          <p class="product-card__name">Colore 1 <span class="wf-note">da definire</span></p>
+          <p class="product-card__price">€ — <span class="wf-note">da definire</span></p>
+          <a href="product.html?ref=textured" class="btn btn--filled product-card__cta">Ordina</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 04 · GRIGLIA EDITORIALE ══════════════════════════════════ -->
+<!-- DEV: CSS Grid editoriale 5/3/4 col con una card su 2 righe.
+     ⚠ Non replicabile nativamente in Elementor. Usare widget HTML
+     con grid CSS custom, oppure Elementor Pro > Container con
+     layout grid. Alternativa: Metro Grid plugin. ★★★ -->
+<section class="section" style="padding-block:clamp(5rem,9vw,8rem);">
+  <div class="wrap">
+    <div class="mood-grid">
+
+      <!-- grande sx — span 2 righe -->
+      <div class="img-ph mood-grid__tall fade"><img src="../Assets/img/mood_03_v2.webp" alt="Bracciali e collana DAG indossati con camicia bianca" style="width:100%;height:100%;object-fit:cover;"></div>
+      <!-- top-center -->
+      <div class="img-ph fade fade-d1"><img src="../Assets/img/braccio_03.webp" alt="Tre bracciali DAG Stones al polso" style="width:100%;height:100%;object-fit:cover;"></div>
+      <!-- card testuale -->
+      <div class="mood-grid__card fade fade-d2">
+        <p style="font-family:var(--font-serif);font-size:clamp(20px,2.5vw,32px);line-height:1.1;color:#F2EDE4;">Made in Milano.</p>
+        <p style="font-family:var(--font-serif);font-size:clamp(20px,2.5vw,32px);line-height:1.1;color:#F2EDE4;">Radici artigianali.</p>
+        <p style="font-family:var(--font-serif);font-size:clamp(20px,2.5vw,32px);line-height:1.1;color:#F2EDE4;">Sguardo contemporaneo.</p>
+      </div>
+      <!-- bottom-center -->
+      <div class="img-ph fade fade-d2" style="height:auto;aspect-ratio:5/4;align-self:start;"><img src="../Assets/img/mood_still.webp" alt="Collana DAG con forbici da sarta su fondo terracotta" style="width:100%;height:100%;object-fit:cover;"></div>
+      <!-- bottom-dx -->
+      <div class="img-ph fade fade-d3" style="height:auto;aspect-ratio:4/3;align-self:start;"><img src="../Assets/img/castello_milano_2.webp" alt="Castello Sforzesco, Milano" style="width:100%;height:100%;object-fit:cover;"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 04 · FULL WIDTH — IL GESTO ══════════════════════════════ -->
+<!-- DEV: Immagine full-width con overlay parziale (48% sx) e testo.
+     Elementor: sezione stretch, background image, overlay solo
+     sul lato sinistro via CSS background-image linear-gradient.
+     Alternativa: Inner Section 2 col, col sx con background scuro
+     e testo, col dx con immagine. ★★ -->
+<!-- ═══ ARTIGIANALITÀ — full bleed ══════════════════════════════ -->
+<section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));align-items:center;">
+  <div style="background:var(--wf-terra);display:flex;flex-direction:column;justify-content:center;padding:clamp(2.5rem,6vw,6rem);align-self:stretch;">
+    <span class="t-label" style="color:rgba(242,237,228,0.6);">Artigianalità</span>
+    <h2 class="t-h2 fade" style="color:#F2EDE4;margin-bottom:1.25rem;">La bellezza di ciò<br>che non si ripete.</h2>
+    <p class="fade fade-d1" style="font-size:15px;color:rgba(242,237,228,0.82);line-height:1.7;margin-bottom:1.25rem;font-weight:300;max-width:480px;">Sul telaio, pietre semipreziose, argento placcato oro e filati prendono forma attraverso un intreccio realizzato interamente a mano.</p>
+    <p class="fade fade-d1" style="font-size:15px;color:rgba(242,237,228,0.82);line-height:1.7;margin-bottom:2rem;font-weight:300;max-width:480px;">Nessuno stampo, nessuna produzione seriale: sono le naturali variazioni della materia e del gesto a rendere ogni gioiello unico.</p>
+    <a href="filosofia.html" class="btn btn--outline-inv btn--brown fade fade-d2" style="align-self:flex-start;">Scopri la filosofia</a>
+  </div>
+  <div class="fade" style="overflow:hidden;aspect-ratio:1/1;align-self:stretch;">
+    <img src="../Assets/img/artigianalita.webp" alt="L'atelier DAG al lavoro" style="width:100%;height:100%;object-fit:cover;">
+  </div>
+</section>
+
+
+<!-- ═══ 06 · STILL LIFE EDITORIALE ════════════════════════════════ -->
+<!-- DEV: Sezione completamente custom — sfondo fotografico + PNG
+     scontornati rivelati in sequenza via IntersectionObserver.
+     ⚠ Non replicabile in Elementor senza codice custom.
+     WordPress: incollare l'intera sezione come widget HTML in
+     Elementor, o registrarla come template PHP nel tema child.
+     Il JS (IntersectionObserver + setTimeout stagger 720ms) va in
+     functions.php → wp_enqueue_script o plugin Code Snippets. ★★★★
+     Immagini necessarie:
+       - 1 fotografia ambientata (JPG, 1920×900, sfondo neutro)
+       - 4 PNG scontornati gioielli (sfondo trasparente, alta risoluzione)
+-->
+<!--
+  In produzione:
+  – Sfondo: fotografia ambientata (superficie neutra con luce naturale morbida)
+  – Gioielli: PNG con sfondo trasparente (scontornati) posizionati via CSS
+  – Ogni pezzo appare in sequenza via IntersectionObserver al primo scroll
+-->
+<section class="still-life" id="stillLife" aria-label="Still life interattivo DAG">
+
+  <!-- Scena: fotografia a tutta larghezza + pin ancorati -->
+  <figure class="sl-scene" id="slScene">
+
+    <!-- Pin 1 · Candy Drop -->
+    <!-- DEV: desktop foto intera, left/top = % della foto · mobile foto zoomata 2.2x, pin su --mx/--my. -->
+    <button class="sl-pin" type="button" data-piece="star" style="left:41.85%;top:42.94%;--mx:63.97%;--my:35.73%;" aria-label="Scopri Muamara Candy Drop"></button>
+    <button class="sl-pin" type="button" data-piece="jaipur" style="left:38.02%;top:44.87%;--mx:55.54%;--my:38.47%;" aria-label="Scopri Muamara Jaipur"></button>
+    <button class="sl-pin" type="button" data-piece="holi" style="left:38.67%;top:50.6%;--mx:56.97%;--my:46.60%;" aria-label="Scopri Muamara Jaipur"></button>
+    <button class="sl-pin" type="button" data-piece="precious" style="left:33.01%;top:53.18%;--mx:44.52%;--my:50.25%;" aria-label="Scopri Muamara Holi"></button>
+    <button class="sl-pin" type="button" data-piece="candy" style="left:34.89%;top:58.94%;--mx:48.66%;--my:58.42%;" aria-label="Scopri Muamara Precious Polki"></button>
+    <button class="sl-pin" type="button" data-piece="jaipur2" style="left:29.27%;top:62.52%;--mx:36.29%;--my:63.50%;" aria-label="Scopri Muamara Star"></button>
+
+    <!-- Schede prodotto (una alla volta) -->
+    <div class="sl-card" data-card="candy" role="dialog" aria-label="Muamara Precious Polki">
+      <button class="sl-card__close" type="button" aria-label="Chiudi">&times;</button>
+      <h3 class="sl-card__name">Muamara Precious Polki</h3>
+      <a class="sl-card__cta" href="product.html?ref=precious-polki">Scopri il prodotto →</a>
+    </div>
+
+    <div class="sl-card" data-card="jaipur" role="dialog" aria-label="Muamara Jaipur">
+      <button class="sl-card__close" type="button" aria-label="Chiudi">&times;</button>
+      <h3 class="sl-card__name">Muamara Jaipur</h3>
+      <a class="sl-card__cta" href="product.html?ref=jaipur">Scopri il prodotto →</a>
+    </div>
+
+    <div class="sl-card" data-card="jaipur2" role="dialog" aria-label="Muamara Star">
+      <button class="sl-card__close" type="button" aria-label="Chiudi">&times;</button>
+      <h3 class="sl-card__name">Muamara Star</h3>
+      <a class="sl-card__cta" href="product.html?ref=star">Scopri il prodotto →</a>
+    </div>
+
+    <div class="sl-card" data-card="holi" role="dialog" aria-label="Muamara Jaipur">
+      <button class="sl-card__close" type="button" aria-label="Chiudi">&times;</button>
+      <h3 class="sl-card__name">Muamara Jaipur</h3>
+      <a class="sl-card__cta" href="product.html?ref=jaipur">Scopri il prodotto →</a>
+    </div>
+
+    <div class="sl-card" data-card="precious" role="dialog" aria-label="Muamara Holi">
+      <button class="sl-card__close" type="button" aria-label="Chiudi">&times;</button>
+      <h3 class="sl-card__name">Muamara Holi</h3>
+      <a class="sl-card__cta" href="product.html?ref=holi">Scopri il prodotto →</a>
+    </div>
+
+    <div class="sl-card" data-card="star" role="dialog" aria-label="Muamara Candy Drop">
+      <button class="sl-card__close" type="button" aria-label="Chiudi">&times;</button>
+      <h3 class="sl-card__name">Muamara Candy Drop</h3>
+      <a class="sl-card__cta" href="product.html?ref=candy-drop">Scopri il prodotto →</a>
+    </div>
+    <img class="sl-photo" src="../Assets/img/punti_luce_v4.webp"
+         alt="Bracciali tessili DAG in pietre semipreziose e filo dorato indossati al polso">
+  </figure>
+
+  <!-- Overlay mobile bottom-sheet -->
+  <div class="sl-sheet-backdrop" id="slBackdrop"></div>
+
+</section>
+
+<!-- ═══ 07 · STORES TEASER ═══════════════════════════════════════ -->
+<!-- DEV: Mini store locator con input città + link a stores.html.
+     L'input è decorativo nel wireframe. In produzione: collegare
+     a stores.html?q={valore} oppure integrare con Google Maps
+     Places Autocomplete JS API. ★★ -->
+<section class="section section--lg band--terra" style="background:#A35D42;border-top:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12);">
+  <div class="wrap--narrow" style="text-align:center;">
+    <span class="t-label fade">Rivenditori</span>
+    <h2 class="t-h2 fade fade-d1" style="margin-bottom:1.25rem;">Trova DAG vicino a te.</h2>
+    <p class="t-body-lg fade fade-d2" style="margin-bottom:2.5rem;">Una rete selezionata di gioiellerie, boutique e concept store accompagna il brand sul territorio.</p>
+    <div class="fade fade-d3" style="display:flex;justify-content:center;">
+      <a href="stores.html" class="btn btn--filled">Cerca i rivenditori</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 08 · EVENTI TEASER ═══════════════════════════════════════ -->
+<section class="section section--lg">
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:3rem;flex-wrap:wrap;gap:1rem;">
+      <div>
+        <h2 class="t-h2 fade fade-d1">Eventi e<br>collaborazioni.</h2>
+      </div>
+      <a href="events.html" class="btn btn--outline fade fade-d1">Tutti gli eventi</a>
+    </div>
+
+    <div class="grid-3" style="gap:1.5rem;">
+      <div class="card-col fade">
+        <div class="card-col__img"><div class="img-ph ar-16-9"><img src="../Assets/img/eventi/whosnext.webp" alt="Who's Next — Parigi" style="width:100%;height:100%;object-fit:cover;"></div></div>
+        <div class="card-col__body">
+          <span class="t-label" style="margin-bottom:.25rem;">Fiera</span>
+          <p class="card-col__title">Who's Next</p>
+          <p class="card-col__text">La fiera internazionale dedicata alla moda e agli accessori, due volte all'anno a Parigi.</p>
+          <p class="t-words">Parigi</p>
+        </div>
+      </div>
+      <div class="card-col fade fade-d1">
+        <div class="card-col__img"><div class="img-ph ar-16-9"><img src="../Assets/img/eventi/formshow_02.webp" alt="Formshow — New York" style="width:100%;height:100%;object-fit:cover;"></div></div>
+        <div class="card-col__body">
+          <span class="t-label" style="margin-bottom:.25rem;">Evento</span>
+          <p class="card-col__title">Formshow</p>
+          <p class="card-col__text">L'appuntamento dello showroom DAG in concomitanza con la New York Fashion Week.</p>
+          <p class="t-words">New York</p>
+        </div>
+      </div>
+      <div class="card-col fade fade-d2">
+        <div class="card-col__img"><div class="img-ph ar-16-9"><img src="../Assets/jacopo_ascari.webp" alt="Collaborazione con l'illustratore Jacopo Ascari" style="width:100%;height:100%;object-fit:cover;"></div></div>
+        <div class="card-col__body">
+          <span class="t-label" style="margin-bottom:.25rem;">Progetti speciali</span>
+          <p class="card-col__title">Jacopo Ascari</p>
+          <p class="card-col__text">Dove il gioiello incontra l'illustrazione: i luoghi in cui DAG porta le proprie collezioni, raccontati attraverso il segno di Jacopo Ascari.</p>
+          <p class="t-words">Illustrazione · Milano</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 09 · CTA FINALE ══════════════════════════════════════════ -->
+<section class="section band--terra" style="padding-block:5rem;background:#A35D42;">
+  <div class="wrap" style="text-align:center;">
+    <span class="t-label fade" style="color:#fff;">Inizia un dialogo</span>
+    <h2 class="t-h2 fade fade-d1" style="margin-bottom:1.25rem;color:#fff;"><span style="white-space:nowrap;">Ogni nuovo intreccio</span><br><span style="white-space:nowrap;">comincia da un incontro.</span></h2>
+    <p class="t-body-lg fade fade-d2" style="margin-bottom:2.5rem;max-width:460px;margin-inline:auto;color:#fff;">Per informazioni sulle collezioni e sui rivenditori scrivici.</p>
+    <div class="btn-row fade fade-d3" style="justify-content:center;">
+      <a href="contact.html" class="btn btn--outline-inv btn--brown">Scrivici</a>
+    </div>
+  </div>
+</section>
+
+<div class="drawer-overlay"></div>
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-grid" style="grid-template-columns:2fr 1fr 1fr 1fr 1fr;">
+    <div>
+      <img src="../Assets/dag_logo_bianco.webp" alt="DAG Gioielli" style="width:60px;height:auto;margin-bottom:1.25rem;opacity:.92;">
+      <p class="footer-tagline">Gioielli tessili realizzati a mano a Milano.</p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Navigazione</p>
+      <a href="about.html">About</a>
+      <a href="filosofia.html">Filosofia</a>
+      <a href="collections.html">Collezioni</a>
+      <a href="stores.html">Stores</a>
+    </div>
+    <!-- E-commerce: colonna Acquisto aggiuntiva rispetto alla vetrina -->
+    <div class="footer-col">
+      <p class="footer-col-title">Acquisto</p>
+      <a href="faq.html">FAQ</a>
+      <a href="shipping.html">Spedizioni</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="account.html">Il mio account</a>
+    </div>
+    <div class="footer-col"><p class="footer-col-title">Brand</p><a href="events.html">Eventi</a><a href="contact.html">Contatti</a><a href="stores.html">Trova un rivenditore</a></div>
+    <div class="footer-col"><p class="footer-col-title">Contatti</p><a href="mailto:info@dag-gioielli.com">info@dag-gioielli.com</a><a class="footer-ig" href="https://www.instagram.com/daggioielli" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 DAG Gioielli · P.IVA <span style="white-space:nowrap;">IT 00000000000</span></p>
+    <div style="display:flex;gap:1.5rem;">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookie.html">Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/hotspots.js"></script>
+<script>
+/* Still life — rivelazione sequenziale al primo scroll */
+(function () {
+  var section = document.querySelector('.still-life');
+  if (!section) return;
+  var pieces = Array.from(section.querySelectorAll('.sl-piece'));
+  var STEP = 720; /* ms tra un pezzo e il successivo */
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    pieces.forEach(function(p){ p.classList.add('revealed'); });
+    return;
+  }
+
+  var triggered = false;
+  var io = new IntersectionObserver(function(entries) {
+    if (triggered || !entries[0].isIntersecting) return;
+    triggered = true;
+    pieces.forEach(function(piece, i) {
+      setTimeout(function(){ piece.classList.add('revealed'); }, i * STEP);
+    });
+    io.disconnect();
+  }, { threshold: 0.22 });
+
+  io.observe(section);
+})();
+</script>
+<script>
+/* Still life interattivo — pin → scheda prodotto */
+(function () {
+  var scene = document.getElementById('slScene');
+  if (!scene) return;
+  var pins = scene.querySelectorAll('.sl-pin');
+  var cards = scene.querySelectorAll('.sl-card');
+  var backdrop = document.getElementById('slBackdrop');
+  var isTouch = window.matchMedia('(max-width: 768px)');
+  var openKey = null;
+
+  function cardFor(key) { return scene.querySelector('.sl-card[data-card="' + key + '"]'); }
+  function pinFor(key)  { return scene.querySelector('.sl-pin[data-piece="' + key + '"]'); }
+
+  function close() {
+    if (!openKey) return;
+    var c = cardFor(openKey), p = pinFor(openKey);
+    if (c) c.classList.remove('is-open');
+    if (p) p.classList.remove('is-active');
+    backdrop.classList.remove('is-visible');
+    openKey = null;
+  }
+
+  function open(key) {
+    if (openKey === key) { close(); return; }
+    close();
+    var c = cardFor(key), p = pinFor(key);
+    if (!c) return;
+    c.classList.add('is-open');
+    if (p && !isTouch.matches) {
+      /* desktop: scheda accanto al pin, a destra del braccio */
+      var sr = scene.getBoundingClientRect(), pr = p.getBoundingClientRect();
+      var top = pr.top + pr.height / 2 - sr.top - c.offsetHeight / 2;
+      top = Math.max(16, Math.min(sr.height - c.offsetHeight - 16, top));
+      c.style.left = (pr.right - sr.left + 18) + 'px';
+      c.style.right = 'auto';
+      c.style.top = top + 'px';
+    }
+    if (p) p.classList.add('is-active');
+    if (isTouch.matches) backdrop.classList.add('is-visible');
+    openKey = key;
+  }
+
+  pins.forEach(function (pin) {
+    var key = pin.getAttribute('data-piece');
+    pin.addEventListener('click', function (e) { e.stopPropagation(); open(key); });
+  });
+
+  cards.forEach(function (card) {
+    card.addEventListener('click', function (e) { e.stopPropagation(); });
+    var x = card.querySelector('.sl-card__close');
+    if (x) x.addEventListener('click', function (e) { e.stopPropagation(); close(); });
+  });
+
+  backdrop.addEventListener('click', close);
+  document.addEventListener('click', function (e) {
+    if (openKey && !scene.contains(e.target)) close();
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
+</script>
+<script src="../js/version-switcher.js"></script>
+</body>
+</html>

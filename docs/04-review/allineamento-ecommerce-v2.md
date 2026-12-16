@@ -1,0 +1,41 @@
+# Allineamento e-commerce → vetrina · anteprima `ecommerce-v2/`
+
+2026-12-16 · riferimento: `DAG-WordPress/sito/` (vetrina APPROVATO 11/11/2026) · istruzione: [istruzioni-sara.md](../03-design/istruzioni-sara.md)
+
+## Decisioni (APPROVATO da Sara, 2026-12-16)
+- Fiere: quelle della vetrina (Who's Next, Formshow, Showroom Milano)
+- Email: `info@dag-gioielli.com`
+- About: rimossa la sezione "Origine" (presente solo nell'e-commerce)
+- Anteprima in `ecommerce-v2/`; `ecommerce/` resta invariato fino all'approvazione
+
+## Pagine aggiornate
+| Pagina | Intervento |
+|---|---|
+| index | Contenuti della vetrina (hero, manifesto, griglia editoriale, artigianalità, still life `punti_luce_v4` con coordinate dei punti, stores, eventi, CTA). **Mantenuta** la griglia prodotti `#le-collezioni`. I punti dello still life portano a `product.html?ref=…` |
+| about | Hero con foto, timeline a spina centrale con miniature, citazione di Milano; tolta "Origine" |
+| filosofia | 3 foto vere al posto dei segnaposto |
+| events | Foto nella hero, Who's Next, Formshow e Showroom con foto, Jacopo Ascari, rassegna stampa con articoli cliccabili |
+| stores | `section--top-tight`, testo allineato, aggiunto il blocco "Sei una boutique?" |
+| contact | `section--top-tight`, `data-recipient`, dopo l'invio porta a `grazie.html` |
+| grazie | Nuova pagina (presa dalla vetrina) |
+| cookie, privacy | Contenuto della vetrina |
+| tutte | Footer: email `.com`, P.IVA, link Privacy/Cookie reali (prima `#`), "Trova un rivenditore", rimosso il telefono segnaposto |
+
+## Componenti / CSS (`ecommerce-v2/css/wireframe.css`)
+Si parte dal CSS della vetrina, a cui si aggiungono i blocchi e-commerce: header con account e carrello, wishlist, card prodotto, PLP, PDP, FAQ, spedizioni, account, breadcrumb.
+- Breadcrumb in hero: subito sotto l'header (`top: var(--header-h)`) e chiaro sulle foto.
+- Tolto `gap:6rem` dalla riduzione mobile, così Contatti è identica alla vetrina.
+
+## Verifiche
+- Altezze delle sezioni uguali alla vetrina a 1440, 820 e 390 px. Unica eccezione la griglia prodotti in Home, che è voluta.
+- Pagine solo e-commerce invariate rispetto a `ecommerce/` a 1440 e 390 px. Cambia solo il footer, di +11px.
+- A 820 px alcune pagine e-commerce (prodotto, checkout, account) hanno il testo un po' più grande: è la tipografia tablet della vetrina.
+- Wishlist, punti dello still life, menu mobile e switcher funzionano. Nessun errore in console, nessuna immagine rotta, nessuno scorrimento orizzontale.
+
+## Criticità aperte
+1. `cart.html` non esiste: l'icona carrello e il pulsante nel menu mobile non portano a una pagina, e il problema c'è già in `ecommerce/`.
+2. Nello still life le schede prodotto ora seguono la vetrina (nome + link) e non hanno più foto e descrizione. I riferimenti `?ref=` sono provvisori.
+3. Nei nomi delle schede dello still life c'è "Jaipur" due volte: confermato per la vetrina.
+4. Le icone account e carrello su mobile restano nel menu, come in `ecommerce/`.
+5. In `ecommerce/` il breadcrumb nella hero ha 28px in più di distanza dall'header, a causa dello switcher. È corretto solo in v2.
+6. Sono ancora aperti i dubbi del LEGGIMI della vetrina: CAP, dicitura dei materiali, email, database dei rivenditori.
