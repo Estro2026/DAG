@@ -6,3 +6,9 @@
 - **Pagine condivise**: index, about, filosofia, collections, stores, events, contact, cookie, privacy
 - **Stato**: decisioni APPROVATO (fiere della vetrina, email .com, tolta "Origine", anteprima in `ecommerce-v2/`); anteprima pronta → [allineamento-ecommerce-v2.md](../04-review/allineamento-ecommerce-v2.md)
 - **Agenti**: precision-layout-qa, responsive-device, frontend-reviewer
+
+## 2026-12-16 · mockup · Stores e-commerce identica al sito live
+- **Fonte**: CLIENTE (Sara) — riferimento: https://www.dag-gioielli.com/rivenditori/ (sito live, WP Store Locator + Leaflet/OSM)
+- **Testo**: "la parte di stores deve essere identica a quella che trovi in questo sito"
+- **Applicato a**: `ecommerce-v2/stores.html` (anteprima). Sostituisce per questa pagina il riferimento alla vetrina `DAG-WordPress/sito/stores.html`.
+- **Agenti**: precision-layout-qa, responsive-device, frontend-reviewer

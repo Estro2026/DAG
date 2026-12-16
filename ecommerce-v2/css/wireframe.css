@@ -2992,3 +2992,159 @@ img, svg, video, iframe { max-width: 100%; }
 }
 .breadcrumb a:hover { color: var(--wf-text); }
 .breadcrumb [aria-current="page"] { color: var(--wf-text); }
+
+/* ════════════════════════════════════════════════════════════════════
+   STORES — replica di www.dag-gioielli.com/rivenditori/
+   ════════════════════════════════════════════════════════════════════ */
+.dag-stores .ds-hero,
+.dag-stores .ds-finder,
+.dag-stores .ds-cta { padding-inline: 72px; }
+.dag-stores .ds-inner { max-width: 1176px; margin-inline: auto; }
+.dag-stores .ds-hero .ds-inner,
+.dag-stores .ds-cta .ds-inner { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.dag-stores .ds-hero .ds-inner { padding: 56px 0 120px; }
+.dag-stores .ds-finder .ds-inner { padding-bottom: 80px; }
+.dag-stores .ds-cta { background: var(--wf-surface); border-top: 1px solid var(--wf-border); }
+.dag-stores .ds-cta .ds-inner { padding: 80px 0; }
+.dag-stores .ds-label { margin: 0 0 16px; font: 500 10px/17px var(--font-sans); letter-spacing: .2em; text-transform: uppercase; color: var(--wf-muted); }
+.dag-stores .ds-title { margin: 0 0 20px; font-family: var(--font-serif); font-weight: 500; font-size: clamp(39px, 7vw, 120px); line-height: .9; letter-spacing: -.04em; color: var(--wf-text); }
+.dag-stores .ds-sub { margin: 0; max-width: 520px; font-family: var(--font-sans); font-weight: 300; font-size: clamp(15px, 1.3vw, 22px); line-height: 1.65; color: var(--wf-muted); }
+.dag-stores .ds-cta__title { margin: 0 0 20px; font-family: var(--font-serif); font-weight: 500; font-size: clamp(31.2px, 4.5vw, 80px); line-height: .95; letter-spacing: -.03em; color: var(--wf-text); }
+.dag-stores .ds-cta__text { max-width: 640px; margin-bottom: 32px; }
+.dag-stores .ds-btn { display: inline-block; padding: 14px 29px; border: 1px solid var(--wf-text); background: var(--wf-text); color: var(--wf-bg); font: 500 10px/17px var(--font-sans); letter-spacing: .14em; text-transform: uppercase; text-decoration: none; transition: background-color .2s ease, color .2s ease; }
+.dag-stores .ds-btn:hover { background: transparent; color: var(--wf-text); }
+.dag-stores .ds-btn:focus-visible { outline: 1px solid var(--wf-terra); outline-offset: 3px; }
+
+/* Locator — base layout del plugin */
+.dag-storelocator #wpsl-wrap {
+  --dag-ink: #3E2C20; --dag-terra: #A25C42; --dag-clay: #C6633E; --dag-muted: #7C6E5F;
+  --dag-cream: #F2EDE4; --dag-surface: #E9E0D2; --dag-border: #DBCFBC; --dag-ghost: #A99C8B;
+  display: flex; width: calc(100% - 2px); margin: 0 auto; font-family: var(--font-sans); font-weight: 300; font-size: 14px; line-height: 1.75; color: var(--dag-ink);
+}
+.dag-storelocator #wpsl-panel,
+.dag-storelocator #wpsl-map { height: 640px; }
+.dag-storelocator #wpsl-panel { flex: 0 0 380px; width: 380px; max-width: 380px; display: flex; flex-direction: column; background: #fff; border: 1px solid #e8e8e8; border-right-color: var(--dag-border); }
+.dag-storelocator #wpsl-map { flex: 1 1 auto; min-width: 0; background: var(--dag-cream); font-family: var(--font-sans); z-index: 0; }
+
+/* Ricerca */
+.dag-storelocator .wpsl-search { flex: 0 0 auto; background: var(--dag-cream); padding: 24px 24px 16px; }
+.dag-storelocator .wpsl-search-wrap { display: flex; align-items: stretch; border: 1px solid var(--dag-border); background: #fff; transition: border-color .2s ease; }
+.dag-storelocator .wpsl-search-wrap:focus-within { border-color: var(--dag-terra); }
+.dag-storelocator #wpsl-search-input { flex: 1 1 auto; min-width: 0; height: 40px; padding: 7px 12px; border: 0; background: transparent; font: 300 14px var(--font-sans); color: var(--dag-ink); outline: none; }
+.dag-storelocator #wpsl-search-input::placeholder { color: var(--dag-ghost); opacity: 1; }
+.dag-storelocator .wpsl-search-action-wrapper { flex: 0 0 auto; display: flex; }
+.dag-storelocator #wpsl-clear-wrapper { width: 40px; justify-content: center; }
+.dag-storelocator #wpsl-clear-search-input { width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; padding: 0; border: 0; background: transparent; color: var(--dag-ghost); cursor: pointer; }
+.dag-storelocator #wpsl-clear-search-input[hidden] { display: none; }
+.dag-storelocator #wpsl-search-btn { width: 40px; height: 40px; margin: 0; padding: 0; display: flex; align-items: center; justify-content: center; background: var(--dag-terra); border: 0; color: #fff; cursor: pointer; transition: background-color .2s ease; }
+.dag-storelocator #wpsl-search-btn:hover,
+.dag-storelocator #wpsl-search-btn:focus-visible { background: var(--dag-clay); }
+.dag-storelocator #wpsl-search-btn svg { width: 18px; height: 18px; stroke: currentColor; }
+
+/* Raggio */
+.dag-storelocator #wpsl-result-filters { position: relative; flex: 0 0 auto; background: var(--dag-cream); padding: 0 24px 20px; border-bottom: 1px solid var(--dag-border); }
+.dag-storelocator #wpsl-show-radius { width: 100%; height: 40px; padding: 0 14px; display: flex; align-items: center; justify-content: space-between; background: #fff; border: 1px solid var(--dag-border); color: var(--dag-ink); font: 400 10px var(--font-sans); cursor: pointer; }
+.dag-storelocator #wpsl-show-radius span { letter-spacing: .14em; }
+.dag-storelocator #wpsl-show-radius::before { content: "Raggio"; color: var(--dag-muted); margin-right: auto; padding-right: 8px; }
+.dag-storelocator #wpsl-show-radius > div { margin-right: 10px; }
+.dag-storelocator #wpsl-show-radius:hover,
+.dag-storelocator #wpsl-show-radius[aria-expanded="true"] { border-color: var(--dag-terra); }
+.dag-storelocator #wpsl-filter-options { position: absolute; left: 24px; right: 24px; top: 40px; z-index: 1001; }
+.dag-storelocator #wpsl-filter-options ul { margin: 0; list-style: none; border: 1px solid var(--dag-border); box-shadow: 0 12px 30px rgba(62, 44, 32, .12); background: #fff; padding: 4px 0; }
+.dag-storelocator #wpsl-filter-options ul[hidden] { display: none; }
+.dag-storelocator #wpsl-filter-options li { font: 300 13px var(--font-sans); color: var(--dag-ink); padding: 8px 14px; cursor: pointer; }
+.dag-storelocator #wpsl-filter-options li:hover,
+.dag-storelocator #wpsl-filter-options li:focus { background: var(--dag-cream); outline: none; }
+.dag-storelocator #wpsl-filter-options li.wpsl-selected-filter-option { color: var(--dag-terra); font-weight: 500; }
+
+/* Lista risultati */
+.dag-storelocator #wpsl-result-list { flex: 1 1 auto; min-height: 0; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--dag-border) transparent; }
+.dag-storelocator #wpsl-result-list::-webkit-scrollbar { width: 6px; }
+.dag-storelocator #wpsl-result-list::-webkit-scrollbar-thumb { background: var(--dag-border); }
+.dag-storelocator #wpsl-stores ul { margin: 0; padding: 0; list-style: none; }
+.dag-storelocator #wpsl-stores li { position: relative; margin: 0; padding: 15px; border-bottom: 1px solid var(--dag-border); background: #fff; cursor: pointer; transition: background-color .2s ease; }
+.dag-storelocator #wpsl-stores li:hover,
+.dag-storelocator #wpsl-stores li:focus-within { background: var(--dag-cream); }
+.dag-storelocator #wpsl-stores li::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: var(--dag-terra); transform: scaleY(0); transition: transform .25s ease; }
+.dag-storelocator #wpsl-stores li:hover::before { transform: scaleY(1); }
+.dag-storelocator #wpsl-stores li.wpsl-no-results-msg,
+.dag-storelocator #wpsl-stores li.wpsl-preloader { padding: 32px 24px; font-size: 14px; color: var(--dag-muted); cursor: default; border-bottom: 0; }
+.dag-storelocator #wpsl-stores li.wpsl-no-results-msg::before,
+.dag-storelocator #wpsl-stores li.wpsl-preloader::before { display: none; }
+.dag-storelocator .wpsl-store-location { padding-right: 64px; }
+.dag-storelocator .wpsl-store-location p { margin: 0 0 20px; line-height: 1.6; }
+.dag-storelocator .wpsl-store-location p > strong { display: block; margin-bottom: 6px; font-family: var(--font-serif); font-size: 16px; font-weight: 500; line-height: 1.15; letter-spacing: -.01em; color: var(--dag-ink); }
+.dag-storelocator .wpsl-store-location p > strong a { color: inherit; text-decoration: none; }
+.dag-storelocator .wpsl-location-name a:hover { color: var(--dag-terra); }
+.dag-storelocator .wpsl-store-location span { display: block; font-size: 14px; font-weight: 300; color: var(--dag-muted); }
+.dag-storelocator .wpsl-store-location .wpsl-country { margin-top: 4px; font-size: 14px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--dag-ghost); }
+.dag-storelocator .wpsl-contact-details span { font-size: 14px; word-break: break-word; }
+.dag-storelocator .wpsl-contact-details strong { font-weight: 500; color: var(--dag-ink); }
+.dag-storelocator .wpsl-contact-details a { color: var(--dag-terra); text-decoration: none; }
+.dag-storelocator .wpsl-contact-details a:hover { color: var(--dag-clay); text-decoration: underline; }
+.dag-storelocator .wpsl-direction-wrap { position: absolute; top: 22px; right: 24px; text-align: right; }
+.dag-storelocator .wpsl-distance { font-size: 14px; font-weight: 500; letter-spacing: .04em; color: var(--dag-terra); white-space: nowrap; }
+.dag-storelocator #wpsl-wrap:not(.dag-searched) .wpsl-direction-wrap { display: none; }
+.dag-storelocator #wpsl-wrap:not(.dag-searched) .wpsl-store-location { padding-right: 0; }
+.dag-storelocator #wpsl-wrap a:focus { outline: none; }
+.dag-storelocator #wpsl-wrap a:focus-visible { outline: 1px solid var(--dag-terra); outline-offset: 2px; }
+
+/* Mappa */
+.dag-storelocator #wpsl-map .leaflet-tile-pane { filter: grayscale(.55) sepia(.18) brightness(1.02) contrast(.95); }
+.dag-storelocator #wpsl-map .leaflet-bar { border: 1px solid var(--dag-border); border-radius: 0; box-shadow: none; }
+.dag-storelocator #wpsl-map .leaflet-bar a { width: 36px; height: 36px; line-height: 34px; border-radius: 0; background: #fff; color: var(--dag-ink); font-family: var(--font-sans); font-weight: 300; font-size: 18px; border-bottom-color: var(--dag-border); text-decoration: none; }
+.dag-storelocator #wpsl-map .leaflet-bar a:hover { background: var(--dag-cream); color: var(--dag-terra); }
+.dag-storelocator #wpsl-map .leaflet-bar a.leaflet-disabled { color: var(--dag-ghost); background: #fff; }
+.dag-storelocator #wpsl-map .leaflet-control-attribution { background: rgba(242, 237, 228, .85); color: var(--dag-muted); font-size: 10px; }
+.dag-storelocator #wpsl-map .leaflet-control-attribution a { color: var(--dag-muted); }
+.dag-storelocator #wpsl-map .marker-cluster { background: rgba(162, 92, 66, .22); }
+.dag-storelocator #wpsl-map .marker-cluster div { background: #A25C42; color: #fff; font-family: var(--font-sans); font-size: 12px; font-weight: 500; border: 2px solid #fff; box-sizing: border-box; }
+.dag-storelocator #wpsl-map .marker-cluster-large div { background: #6E3A28; }
+.dag-storelocator #wpsl-map .leaflet-popup-content-wrapper { border-radius: 0; border: 1px solid var(--dag-border); box-shadow: 0 14px 34px rgba(62, 44, 32, .16); padding: 0; }
+.dag-storelocator #wpsl-map .leaflet-popup-tip { box-shadow: none; border: 1px solid var(--dag-border); }
+.dag-storelocator #wpsl-map .leaflet-popup-content { margin: 18px 22px; font-family: var(--font-sans); font-size: 13px; font-weight: 300; line-height: 1.6; color: var(--dag-muted); }
+.dag-storelocator #wpsl-map .leaflet-popup-content p { margin: 0; }
+.dag-storelocator #wpsl-map .leaflet-popup-content p + p { margin-top: 8px; }
+.dag-storelocator #wpsl-map .wpsl-info-window > p:first-child > strong { display: block; margin-bottom: 4px; font-family: var(--font-serif); font-size: 20px; font-weight: 500; line-height: 1.15; color: var(--dag-ink); }
+.dag-storelocator #wpsl-map .leaflet-popup-content span { display: block; }
+.dag-storelocator #wpsl-map .leaflet-popup-content a { color: var(--dag-terra); text-decoration: none; }
+.dag-storelocator #wpsl-map .wpsl-info-window > p:first-child > strong a { color: inherit; }
+.dag-storelocator #wpsl-map .leaflet-popup-content a:hover { color: var(--dag-clay); text-decoration: underline; }
+.dag-storelocator #wpsl-map .leaflet-popup-close-button { color: var(--dag-muted); top: 6px; right: 6px; }
+.dag-storelocator #wpsl-map .leaflet-popup-content .wpsl-contact-details strong { font-weight: 500; color: var(--dag-ink); }
+.dag-storelocator #wpsl-map .leaflet-popup-content .wpsl-contact-details span { font-size: 12px; word-break: break-word; }
+.dag-storelocator #wpsl-map .wpsl-info-actions:empty { display: none; }
+
+/* Tablet / mobile: mappa sopra, lista sotto */
+@media (max-width: 900px) {
+  .dag-storelocator #wpsl-wrap { flex-direction: column; }
+  .dag-storelocator #wpsl-map { order: -1; width: 100%; height: 380px; border-bottom: 1px solid var(--dag-border); }
+  .dag-storelocator #wpsl-panel { flex: 0 0 auto; width: 100%; max-width: none; height: auto; border-right: 0; }
+  .dag-storelocator #wpsl-result-list { max-height: 60vh; }
+  .dag-storelocator .wpsl-search { padding: 20px 20px 14px; }
+  .dag-storelocator #wpsl-result-filters { padding: 0 20px 16px; }
+  .dag-storelocator #wpsl-filter-options { left: 20px; right: 20px; }
+  .dag-storelocator .wpsl-direction-wrap { top: 20px; right: 20px; }
+}
+@media (max-width: 1024px) {
+  .dag-stores .ds-hero,
+  .dag-stores .ds-finder,
+  .dag-stores .ds-cta { padding-inline: 5vw; }
+  .dag-stores .ds-hero .ds-inner { padding: 47.6px 0 102px; }
+  .dag-stores .ds-finder .ds-inner { padding-bottom: 68px; }
+  .dag-stores .ds-cta .ds-inner { padding: 68px 0; }
+  .dag-stores .ds-label { font-size: 12px; line-height: 20px; }
+  .dag-stores .ds-sub { font-size: 19px; line-height: 1.6; }
+  .dag-stores .ds-cta__title { font-size: 5vw; line-height: 1.12; }
+}
+@media (max-width: 767px) {
+  .dag-stores .ds-hero,
+  .dag-stores .ds-finder,
+  .dag-stores .ds-cta { padding-inline: 16px; }
+  .dag-stores .ds-label { font-size: 10px; line-height: 17px; }
+  .dag-stores .ds-sub { font-size: 15px; line-height: 1.65; }
+  .dag-stores .ds-cta__title { font-size: 8vw; line-height: .95; }
+  .dag-stores .ds-btn { padding: 13px 22px; letter-spacing: .1em; }
+  .dag-storelocator #wpsl-map { height: 350px; }
+  .dag-storelocator #wpsl-panel { height: 450px; }
+}

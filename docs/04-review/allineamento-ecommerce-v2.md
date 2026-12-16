@@ -39,3 +39,16 @@ Si parte dal CSS della vetrina, a cui si aggiungono i blocchi e-commerce: header
 4. Le icone account e carrello su mobile restano nel menu, come in `ecommerce/`.
 5. In `ecommerce/` il breadcrumb nella hero ha 28px in più di distanza dall'header, a causa dello switcher. È corretto solo in v2.
 6. Sono ancora aperti i dubbi del LEGGIMI della vetrina: CAP, dicitura dei materiali, email, database dei rivenditori.
+
+## Aggiornamento 2026-12-16 · Stores = sito live (istruzione CLIENTE)
+`ecommerce-v2/stores.html` replica https://www.dag-gioielli.com/rivenditori/. Sostituisce la versione della vetrina, che aveva un altro titolo e dati segnaposto.
+- **Titolo**: "Trova DAG nei migliori rivenditori." con gli stessi testi, dimensioni e spaziature del sito live.
+- **Localizzatore**: ricerca per città, indirizzo o CAP, raggio (10–500 km, predefinito 50), elenco a sinistra e mappa Leaflet con OpenStreetMap a destra. I punti sono raggruppati, la mappa ha lo stesso filtro di colore e il popup del rivenditore è identico. Sotto i 900px la mappa va sopra e la lista sotto.
+- **Dati**: i 144 rivenditori reali esportati dal sito live, in `ecommerce-v2/js/stores-data.js`.
+- **Blocco boutique**: "Sei una boutique o un concept store?" con il pulsante "Scrivici" che porta a `contact.html?type=boutique`.
+- **Verifiche**: misure uguali al sito live a 1440, 820 e 390 px (scarto massimo 1–2px). Cercando "Torino" escono gli stessi 4 risultati con le stesse distanze. Funzionano il raggio, il messaggio "nessun risultato" e il pulsante per cancellare. Nessun errore in console.
+- **Note**:
+  - Leaflet e markercluster si caricano da CDN (unpkg).
+  - La ricerca delle città usa Nominatim (OSM), lo stesso servizio del sito live.
+  - In e-commerce resta il breadcrumb sopra il titolo, che sul sito live non c'è.
+  - Il title SEO è ancora quello della vetrina ("Store Locator Italia"), ma i rivenditori sono in 22 paesi.
