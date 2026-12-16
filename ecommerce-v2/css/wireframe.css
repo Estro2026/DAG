@@ -408,9 +408,9 @@ img { display: block; max-width: 100%; }
   font-family: var(--font-sans);
   font-size: 10px;
   font-weight: 500;
-  letter-spacing: 0.14em;
+  letter-spacing: 1.4px;
   text-transform: uppercase;
-  padding: 0.85rem 1.8rem;
+  padding: 14px 29px;
   border: 1px solid currentColor;
   cursor: pointer;
   transition: background var(--transition), color var(--transition);
@@ -2227,7 +2227,6 @@ img, svg, video, iframe { max-width: 100%; }
   .hero__content .t-body-lg { max-width: 100% !important; }
   .hero__content .t-h1 { margin-bottom: 1rem; }
   .scroll-cue { display: none; }
-  .btn { padding: 0.8rem 1.4rem; }
   .step { grid-template-columns: 40px 1fr; gap: 1rem; padding-block: 1.5rem; }
   .step__n { font-size: 34px; }
   .hotspot-card { width: min(240px, calc(100vw - 3rem)); }
@@ -2332,7 +2331,6 @@ img, svg, video, iframe { max-width: 100%; }
 /* ── ≤360px — schermi minimi ─────────────── */
 @media (max-width: 360px) {
   .t-h1 { font-size: 30px; }
-  .btn { font-size: 9.5px; letter-spacing: 0.1em; padding: 0.75rem 1rem; }
   .drawer-nav a { font-size: 21px; }
   .material-strip { grid-template-columns: 1fr 1fr; gap: 0.75rem; }
 }
@@ -3157,3 +3155,40 @@ img, svg, video, iframe { max-width: 100%; }
   .form-type-sel { flex-direction: column; }
   .form-type-btn { border-right: none; border-bottom: 1px solid var(--wf-border); }
 }
+
+/* Bottoni come il sito live: ≤767 padding 13/22 e tracking 1px; hero mobile a tutta larghezza */
+@media (max-width: 767px) {
+  .btn { padding: 13px 22px; letter-spacing: 1px; }
+  .hero__content .btn-row { display: grid; width: 100%; grid-auto-flow: row; gap: 10px; }
+  .hero__content .btn-row .btn { width: 100%; }
+}
+@media (min-width: 768px) and (max-width: 768px) { .hero__content .btn-row { grid-auto-flow: column; } }
+@media (max-width: 1024px) { .press-cta { margin-top: 52px !important; } }
+@media (max-width: 1024px) { .imperf-rule { margin-block: 42px !important; } }
+/* Form Contatti su mobile: passo campi, altezze e nota come il live */
+@media (max-width: 767px) {
+  .contact-grid .form-grid { gap: 0; }
+  .contact-grid .form-group { gap: 1px; }
+  .contact-grid .form-input { line-height: 24px; }
+  .contact-grid .form-select { height: 50px; }
+  .contact-grid .form-textarea { min-height: 146px; line-height: 24px; }
+  .contact-grid .form-note { line-height: 24.5px; margin-top: 15px; }
+}
+/* About · timeline mobile come il live: foto tonda → anno → titolo/testo */
+@media (max-width: 768px) {
+  .story__yearcell .story__thumb { grid-row: 1; margin: 28px 0; }
+  .story__yearcell .story__year { grid-row: 2; padding-top: 0; padding-bottom: 15px; }
+  .story__row--year:has(.story__thumb) > .story__right { grid-row: 3; }
+  .story__row--year:has(.story__thumb) .story__dot { top: calc(28px + 140px + 28px + 17px); }
+}
+@media (max-width: 767px) {
+  .story .t-body[style*="max-width:440px"],
+  .story [style*="max-width:460px;margin-left:auto"] { max-width: none !important; }
+  .story__now { max-width: none; }
+}
+/* Filosofia · fasi del processo su mobile: interlinea e misura del testo come il live */
+@media (max-width: 767px) { .step__text { line-height: 1.7; max-width: 480px; } }
+@media (min-width: 768px) and (max-width: 1024px) { .manifesto-grid { gap: 33px !important; } }
+/* Still life home su mobile: margini laterali come il live (16→20px, poi 5vw) */
+@media (max-width: 767px) { .still-life { padding-inline: 5vw; } }
+@media (max-width: 640px) { .still-life { padding-inline: clamp(16px, 4vw, 20px); } }

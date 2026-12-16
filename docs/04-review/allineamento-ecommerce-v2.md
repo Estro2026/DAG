@@ -77,3 +77,25 @@ Riferimento: https://www.dag-gioielli.com/ (vetrina online). Pagine confrontate:
 - **Note**:
   - Le checkbox privacy dei form portano ancora a `privacy.html`; sul live portano a `/privacy-policy/`.
   - La sezione 03 della home ha la griglia prodotti dell'e-commerce al posto di "Stones & Textured" (scelta già fatta).
+
+## Aggiornamento 2026-12-16 (2) · Privacy form, pulsanti, scarti residui (istruzione CLIENTE)
+- **Privacy nei form**:
+  - Contatti (3 form), Account e Checkout puntano alla Privacy Policy iubenda.
+  - In Checkout il link "Termini e Condizioni" resta su `privacy.html`, perché sul live non esiste una pagina termini da usare.
+- **Pulsanti (regola condivisa `.btn`)**:
+  - Ora seguono il live: sotto 768px padding 13/22 e spaziatura lettere 1px; sopra, padding 14/29 e 1.4px.
+  - Nella hero mobile occupano tutta la larghezza, uno sotto l'altro, a 10px di distanza.
+  - Tolta la regola ≤360px che li rimpiccioliva.
+- **About · timeline su mobile**:
+  - Ordine come il live: foto tonda, poi anno, poi titolo e testo.
+  - Tra 641 e 767px i testi non hanno più il limite di 440/460px.
+- **Ritocchi puntuali**:
+  - Eventi: margini della linea in "Progetti speciali"; pulsante Press +20px sotto i 1025px.
+  - Filosofia: linea in "Artigianalità" (42px sotto i 1025px); testi delle fasi del processo su mobile (interlinea 1.7, larghezza massima 480px).
+  - Contatti mobile: passo dei campi 85px, area messaggio 146px, nota finale.
+  - Home: spazio nel manifesto su tablet (33px); margini laterali dello still life su mobile.
+- **Esito**:
+  - Home, About, Filosofia ed Eventi coincidono col live entro ±6px a 1440, 1024, 820, 767, 700, 540 e 390px.
+  - Contatti coincide entro +11px.
+  - Nessuno sforamento orizzontale e nessuna immagine mancante, su 19 pagine e 5 larghezze.
+- **Nota metodo**: misure fatte con finestra di prova larga 1920px. Due controlli precedenti sopra i 1440px erano limitati dalla larghezza del pannello e sono stati rifatti.

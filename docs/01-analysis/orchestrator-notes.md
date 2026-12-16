@@ -14,3 +14,4 @@
 - Per precision-layout-qa: confronto pagine condivise `ecommerce-v2/*` con https://www.dag-gioielli.com/ (home, chi-siamo, filosofia, eventi, contatti) per testi, sezioni e misure.
 - Per responsive-device: stesso confronto a 1440, 1024, 820 e 390 px.
 - Esito (2026-12-16): breakpoint mobile di v2 portato a ≤767px come il live. Footer allineato a /contatti/. Scarti residui in docs/04-review/allineamento-ecommerce-v2.md.
+- Per precision-layout-qa / responsive-device (2026-12-16): i pulsanti di v2 seguono il live: sotto 768px padding 13/22 e tracking 1px, sopra padding 14/29 e tracking 1.4px; nella hero mobile vanno a tutta larghezza. Timeline About su mobile: foto → anno → testo. Esito in docs/04-review/allineamento-ecommerce-v2.md.

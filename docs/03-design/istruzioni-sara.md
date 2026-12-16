@@ -18,3 +18,9 @@
 - **Testo**: (1) Contatti, hero: il "." deve stare sulla stessa riga di "contatto"; (2) footer: info essenziali dell'azienda, Privacy Policy, Cookie e IG come su /contatti/; (3) check generale con la vetrina online, anche breakpoint e mobile.
 - **Applicato a**: `ecommerce-v2/` (tutte le pagine per il footer)
 - **Agenti**: precision-layout-qa, responsive-device
+
+## 2026-12-16 · mockup · Privacy form, scarti residui, pulsanti hero mobile
+- **Fonte**: CLIENTE (Sara) — riferimento: https://www.dag-gioielli.com/
+- **Testo**: privacy dei form su iubenda; sistemare gli scarti residui col live; nella hero mobile i pulsanti hanno dimensioni diverse dal sito online.
+- **Applicato a**: `ecommerce-v2/` (CSS condiviso + contact/account/checkout/about/events/filosofia/index)
+- **Agenti**: precision-layout-qa, responsive-device
