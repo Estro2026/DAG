@@ -49,6 +49,6 @@ Si parte dal CSS della vetrina, a cui si aggiungono i blocchi e-commerce: header
 - **Verifiche**: misure uguali al sito live a 1440, 820 e 390 px (scarto massimo 1–2px). Cercando "Torino" escono gli stessi 4 risultati con le stesse distanze. Funzionano il raggio, il messaggio "nessun risultato" e il pulsante per cancellare. Nessun errore in console.
 - **Note**:
   - Leaflet e markercluster si caricano da CDN (unpkg).
-  - La ricerca delle città usa Nominatim (OSM), lo stesso servizio del sito live.
+  - La ricerca delle città usa Nominatim (OSM). Il sito live usa il provider OSM del plugin: il servizio esatto non è stato verificato, ma i risultati coincidono.
   - In e-commerce resta il breadcrumb sopra il titolo, che sul sito live non c'è.
   - Il title SEO è ancora quello della vetrina ("Store Locator Italia"), ma i rivenditori sono in 22 paesi.
