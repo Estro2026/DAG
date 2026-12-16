@@ -1025,7 +1025,7 @@ img { display: block; max-width: 100%; }
   .ec-slide { width: clamp(220px, 52vw, 380px); height: 68%; }
   .ec-title { font-size: clamp(52px, 8vw, 110px); }
 }
-@media (max-width: 640px) {
+@media (max-width: 767px) {
   .editorial-carousel { height: 92vh; min-height: 500px; }
   .ec-track { padding-inline: 40vw; gap: 10px; }
   .ec-slide { width: 76vw; height: 62%; }
@@ -1201,7 +1201,7 @@ img { display: block; max-width: 100%; }
   .ci-right { order: -1; } /* immagine sopra su mobile */
   .ci-img-stack { max-width: 420px; }
 }
-@media (max-width: 640px) {
+@media (max-width: 767px) {
   .ci-name { font-size: clamp(22px, 7vw, 34px); }
 }
 
@@ -1486,12 +1486,10 @@ img { display: block; max-width: 100%; }
   .sl-fld--loc { flex: 1 1 100%; }
   .sl-btn { flex: 1 1 100%; }
 }
-@media (max-width: 640px) {
+@media (max-width: 767px) {
   :root { --section-v: 3rem; --pad: 1.25rem; }
   .grid-3, .grid-4 { grid-template-columns: 1fr; }
   .form-grid { grid-template-columns: 1fr; }
-  .form-type-sel { flex-direction: column; }
-  .form-type-btn { border-right: none; border-bottom: 1px solid var(--wf-border); }
   .footer-grid { grid-template-columns: 1fr; gap: 1.5rem; }
   .footer-bottom { flex-direction: column; text-align: center; }
   .btn-row { flex-direction: column; }
@@ -2204,7 +2202,7 @@ img, svg, video, iframe { max-width: 100%; }
 }
 
 /* ── ≤900px ──────────────────────────────── */
-@media (max-width: 900px) and (min-width: 641px) {
+@media (max-width: 900px) and (min-width: 768px) {
   .footer-grid { grid-template-columns: 1fr 1fr; }
   /* override inline style sul footer (specificità inline vince sulle classi) */
   .footer-grid[style*="grid-template-columns"] { grid-template-columns: 1fr 1fr !important; }
@@ -2245,9 +2243,10 @@ img, svg, video, iframe { max-width: 100%; }
   [style*="padding-inline:var(--pad)"] { padding-inline: var(--pad) !important; }
 }
 
-/* ── ≤640px — mobile ─────────────────────── */
-@media (max-width: 640px) {
-  .t-h1    { font-size: clamp(34px, 9.5vw, 56px); }
+/* ── ≤767px — mobile (breakpoint del sito live, Elementor) ── */
+@media (max-width: 767px) {
+  :root { --pad: clamp(16px, calc(10vw - 23px), 38px); }
+  .t-h1    { font-size: clamp(30px, 10vw, 44px); }
   .t-h2    { font-size: clamp(28px, 8vw, 44px); }
   .t-h3    { font-size: clamp(22px, 6.4vw, 32px); }
   .t-quote { font-size: clamp(19px, 5.6vw, 28px); }
@@ -2312,7 +2311,7 @@ img, svg, video, iframe { max-width: 100%; }
 
 /* ── ≤480px — mobile small ───────────────── */
 @media (max-width: 480px) {
-  :root { --pad: 1rem; --header-h: 58px; --gap: 1rem; }
+  :root { --header-h: 58px; --gap: 1rem; }
   .wordmark-logo { height: 30px; }
   .t-h1 { font-size: clamp(30px, 10vw, 44px); }
   .drawer-nav a { font-size: 23px; }
@@ -2707,8 +2706,8 @@ img, svg, video, iframe { max-width: 100%; }
   .places-grid { grid-template-columns: 1fr !important; }
   .places-grid > * + * { border-left: 0; border-top: 1px solid var(--wf-border); }
 }
-@media (min-width: 641px) and (max-width: 1024px) { .t-quote { font-size: clamp(30px, 4vw, 38px); } }
-@media (max-width: 640px) { .coll-row--2 { grid-template-columns: 1fr !important; } }
+@media (min-width: 768px) and (max-width: 1024px) { .t-quote { font-size: clamp(30px, 4vw, 38px); } }
+@media (max-width: 767px) { .coll-row--2 { grid-template-columns: 1fr !important; } }
 @media (max-width: 768px) { .story__now .story__year { text-align: left; } .story__row--now .story__dot { top: calc(clamp(3rem, 6vw, 5.5rem) + 1.2rem); } .story__row--now .story__axis--end::before { height: calc(clamp(3rem, 6vw, 5.5rem) + 1.2rem); } }
 .story__now--right { margin-left: 0; }
 .story__now--right .story__year { text-align: left; }
@@ -2719,7 +2718,7 @@ img, svg, video, iframe { max-width: 100%; }
 @media (max-width: 1024px) { .manifesto-title { font-size: clamp(30px, 7vw, 60px); } }
 
 /* ── Tablet: tipografia più leggibile (641–1024px) ── */
-@media (min-width: 641px) and (max-width: 1024px) {
+@media (min-width: 768px) and (max-width: 1024px) {
   .t-label { font-size: 12px; }
   .t-body { font-size: 17px; line-height: 1.7; }
   .t-body-lg { font-size: 19px; line-height: 1.6; }
@@ -2735,7 +2734,7 @@ img, svg, video, iframe { max-width: 100%; }
 }
 
 /* ── Collezioni mobile: foto verticali leggermente zoomate sul soggetto ── */
-@media (max-width: 640px) {
+@media (max-width: 767px) {
   .coll-row .img-ph { overflow: hidden; }
   .coll-row .img-ph img { transform: scale(1.18); transform-origin: 50% 55%; }
 }
@@ -2746,7 +2745,7 @@ img, svg, video, iframe { max-width: 100%; }
   main > .editorial-full.img-ph.ar-16-9,
   .editorial-full.img-ph.ar-16-9[style*="width:100%"] { aspect-ratio: 4 / 3 !important; }
 }
-@media (max-width: 640px) {
+@media (max-width: 767px) {
   .editorial-full.img-ph.ar-16-9,
   main > .editorial-full.img-ph.ar-16-9,
   .editorial-full.img-ph.ar-16-9[style*="width:100%"] { aspect-ratio: 5 / 4 !important; }
@@ -3147,4 +3146,14 @@ img, svg, video, iframe { max-width: 100%; }
   .dag-stores .ds-btn { padding: 13px 22px; letter-spacing: .1em; }
   .dag-storelocator #wpsl-map { height: 350px; }
   .dag-storelocator #wpsl-panel { height: 450px; }
+}
+
+/* ── Allineamento al sito live dag-gioielli.com (2026-12-16) ── */
+@media (max-width: 1024px) { .contact-grid { gap: 64px !important; } }
+@media (max-width: 767px)  { .contact-grid { gap: 48px !important; } }
+@media (max-width: 767px)  { .places-grid > div { padding: 48px 32px !important; } }
+/* selettore "Scrivo come": in riga fino a 641px, in colonna sotto (come il live) */
+@media (max-width: 640px) {
+  .form-type-sel { flex-direction: column; }
+  .form-type-btn { border-right: none; border-bottom: 1px solid var(--wf-border); }
 }

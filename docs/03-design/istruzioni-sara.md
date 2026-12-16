@@ -12,3 +12,9 @@
 - **Testo**: "la parte di stores deve essere identica a quella che trovi in questo sito"
 - **Applicato a**: `ecommerce-v2/stores.html` (anteprima). Sostituisce per questa pagina il riferimento alla vetrina `DAG-WordPress/sito/stores.html`.
 - **Agenti**: precision-layout-qa, responsive-device, frontend-reviewer
+
+## 2026-12-16 · mockup · Contatti, footer, check col sito live
+- **Fonte**: CLIENTE (Sara) — riferimento: https://www.dag-gioielli.com/ (vetrina online)
+- **Testo**: (1) Contatti, hero: il "." deve stare sulla stessa riga di "contatto"; (2) footer: info essenziali dell'azienda, Privacy Policy, Cookie e IG come su /contatti/; (3) check generale con la vetrina online, anche breakpoint e mobile.
+- **Applicato a**: `ecommerce-v2/` (tutte le pagine per il footer)
+- **Agenti**: precision-layout-qa, responsive-device

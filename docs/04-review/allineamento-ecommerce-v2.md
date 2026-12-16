@@ -52,3 +52,28 @@ Si parte dal CSS della vetrina, a cui si aggiungono i blocchi e-commerce: header
   - La ricerca delle città usa Nominatim (OSM). Il sito live usa il provider OSM del plugin: il servizio esatto non è stato verificato, ma i risultati coincidono.
   - In e-commerce resta il breadcrumb sopra il titolo, che sul sito live non c'è.
   - Il title SEO è ancora quello della vetrina ("Store Locator Italia"), ma i rivenditori sono in 22 paesi.
+
+## Aggiornamento 2026-12-16 · Contatti, footer, check col sito live (istruzione CLIENTE)
+Riferimento: https://www.dag-gioielli.com/ (vetrina online). Pagine confrontate: home, chi-siamo, filosofia, eventi, contatti, a 1440, 1024, 820, 767, 700, 540 e 390 px.
+- **Contatti, hero**: il "." resta sulla stessa riga di "contatto" a tutte le larghezze (prima andava a capo da solo sopra i ~1600px). Nessun altro titolo ha punteggiatura isolata: controllate 13 pagine a 9 larghezze.
+- **Footer (tutte le pagine v2)**:
+  - ragione sociale, indirizzo e P.IVA come sul live;
+  - Privacy Policy e Cookie Policy puntano a iubenda (87608782);
+  - Instagram punta a @daggioielli.
+  - Resta in più la colonna "Acquisto", propria dell'e-commerce.
+- **Breakpoint mobile**:
+  - Il live (Elementor) passa a mobile a ≤767px, mentre la vetrina zip lo faceva a ≤640px. In v2 le regole mobile ora valgono a ≤767px e quelle tablet da 768px.
+  - Margini laterali mobile come sul live: da 16 a 38px in modo graduale.
+  - Titolo H1 mobile al massimo 44px.
+  - Il selettore "Scrivo come" va in colonna solo a ≤640px.
+- **Correzioni puntuali**:
+  - gap Contatti 64px su tablet e 48px su mobile;
+  - box Milano/Arezzo/India di Filosofia con padding 48/32 su mobile.
+- **Esito**:
+  - A 1440, 1024 e 820 le sezioni coincidono col live entro ±25px.
+  - A 390 e 540 coincidono entro ±30px, tranne Contatti (+38/+57, perché il form ha spaziature interne diverse).
+  - Tra 700 e 767 restano scarti su About (+74/+124), Contatti (+148) e Filosofia (−34): dipendono da immagini e testi più alti.
+  - Nessuna pagina sfora in larghezza.
+- **Note**:
+  - Le checkbox privacy dei form portano ancora a `privacy.html`; sul live portano a `/privacy-policy/`.
+  - La sezione 03 della home ha la griglia prodotti dell'e-commerce al posto di "Stones & Textured" (scelta già fatta).
