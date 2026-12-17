@@ -29,3 +29,8 @@
 - **Fonte**: CLIENTE (Sara) — "non ci siamo ancora con la dimensione dei bottoni"; riferimento https://www.dag-gioielli.com/
 - **Applicato a**: `ecommerce-v2/css/wireframe.css` (regola condivisa)
 - **Agenti**: precision-layout-qa, responsive-device
+
+## 2026-12-17 · mockup · Contatti, CTA form
+- **Fonte**: CLIENTE (Sara) — "nel mobile pagina contatti nella cta del form 'invia richiesta' il testo deve essere al centro"
+- **Applicato a**: `ecommerce-v2/css/wireframe.css` (`.contact-grid button[type="submit"]`, tutti e 3 i form, tutte le larghezze)
+- **Agenti**: precision-layout-qa

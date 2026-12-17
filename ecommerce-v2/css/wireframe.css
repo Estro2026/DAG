@@ -3198,4 +3198,4 @@ img, svg, video, iframe { max-width: 100%; }
   .btn-row:has(> .btn + .btn) > .btn { width: 100%; }
 }
 /* "Invia richiesta" del form Contatti: 51px e tracking 1.4px a tutte le larghezze, come il live */
-.contact-grid button[type="submit"] { line-height: 17px; letter-spacing: 1.4px; }
+.contact-grid button[type="submit"] { line-height: 17px; letter-spacing: 1.4px; justify-content: center; }
