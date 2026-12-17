@@ -24,3 +24,8 @@
 - **Testo**: privacy dei form su iubenda; sistemare gli scarti residui col live; nella hero mobile i pulsanti hanno dimensioni diverse dal sito online.
 - **Applicato a**: `ecommerce-v2/` (CSS condiviso + contact/account/checkout/about/events/filosofia/index)
 - **Agenti**: precision-layout-qa, responsive-device
+
+## 2026-12-17 · mockup · Dimensione pulsanti
+- **Fonte**: CLIENTE (Sara) — "non ci siamo ancora con la dimensione dei bottoni"; riferimento https://www.dag-gioielli.com/
+- **Applicato a**: `ecommerce-v2/css/wireframe.css` (regola condivisa)
+- **Agenti**: precision-layout-qa, responsive-device

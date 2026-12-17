@@ -3192,3 +3192,10 @@ img, svg, video, iframe { max-width: 100%; }
 /* Still life home su mobile: margini laterali come il live (16→20px, poi 5vw) */
 @media (max-width: 767px) { .still-life { padding-inline: 5vw; } }
 @media (max-width: 640px) { .still-life { padding-inline: clamp(16px, 4vw, 20px); } }
+/* Coppie di pulsanti su mobile: a tutta larghezza, impilate a 10px (come il live su home, about, eventi) */
+@media (max-width: 767px) {
+  .btn-row:has(> .btn + .btn) { display: grid; width: 100%; grid-auto-flow: row; gap: 10px; }
+  .btn-row:has(> .btn + .btn) > .btn { width: 100%; }
+}
+/* "Invia richiesta" del form Contatti: 51px e tracking 1.4px a tutte le larghezze, come il live */
+.contact-grid button[type="submit"] { line-height: 17px; letter-spacing: 1.4px; }

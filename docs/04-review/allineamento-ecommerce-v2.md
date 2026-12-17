@@ -99,3 +99,8 @@ Riferimento: https://www.dag-gioielli.com/ (vetrina online). Pagine confrontate:
   - Contatti coincide entro +11px.
   - Nessuno sforamento orizzontale e nessuna immagine mancante, su 19 pagine e 5 larghezze.
 - **Nota metodo**: misure fatte con finestra di prova larga 1920px. Due controlli precedenti sopra i 1440px erano limitati dalla larghezza del pannello e sono stati rifatti.
+
+## Aggiornamento 2026-12-17 · Pulsanti (istruzione CLIENTE)
+- **Coppie di pulsanti sotto 768px**: a tutta larghezza, impilate a 10px, come il live. Vale per About ("Scopri la filosofia" / "Contattaci"), Eventi ("Collaborazioni e press" / "Sei una boutique?"), Collezioni e Grazie. Prima andava a tutta larghezza solo la coppia della hero.
+- **"Invia richiesta" (Contatti)**: alto 51px con spaziatura lettere 1.4px a tutte le larghezze, come il live.
+- **Verifica**: i pulsanti di Home, About, Eventi, Contatti e Stores coincidono col live per larghezza, altezza e posizione a 390, 820 e 1440px.
